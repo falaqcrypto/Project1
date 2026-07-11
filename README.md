@@ -1,6 +1,6 @@
 # SecureGov 
 
-A static recruitment website for SecureGov, a government IT & Cybersecurity Services Agency, built for COS10026 Web Technology (Applied Web Project Part 1).
+A static recruitment website for SecureGov, a government IT & Cybersecurity Services Agency
 
 
 ## Pages
